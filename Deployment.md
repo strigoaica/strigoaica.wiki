@@ -13,11 +13,11 @@ export STRIGOAICA_REMOTE_USER=larry
 export STRIGOAICA_REMOTE_HOST=google.com
 
 # Run deploy
-. ~/.strigoaica_exports_google && ./scripts/deploy.sh 
+. ~/.strigoaica_exports_google && ./scripts/deploy.sh --files 
 ``` 
 
 ## Template Path
-If you want to keep your template file also under VCS you can use the **-t** flag of the `deploy.sh`
+If you want to keep your template files also under VCS you can use the **--templates** flag of the `deploy.sh`
 ```
-./scripts/deploy.sh -t /home/larry/google/strigoaica-templates
+./scripts/deploy.sh --templates /home/larry/google/strigoaica-templates
 ```
